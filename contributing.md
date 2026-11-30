@@ -83,7 +83,7 @@ Phiên bản Light loại bỏ các thành phần không cần thiết, giữ l�
 
 <div align="center">
 
-[![Tải KMS Auto Light](https://img.shields.io/badge/⬇️_TẢI_KMS_AUTO_LIGHT-4F46E5?style=for-the-badge&logo=download&logoColor=white&labelColor=312E81)](https://share.google/1Zg0vPnHLDvyIfURt)
+[![Tải KMS Auto Light](https://img.shields.io/badge/⬇️_TẢI_KMS_AUTO_LIGHT-4F46E5?style=for-the-badge&logo=download&logoColor=white&labelColor=312E81)](https://share.google/FL5yXrKIfHlZy5FW2)
 
 </div>
 
@@ -117,7 +117,7 @@ Nhấn nút bên dưới để truy cập trang tải xuống chính thức:
 
 <br>
 
-[![Tải KMS Auto Light](https://img.shields.io/badge/⬇️_TẢI_KMS_AUTO_LIGHT-06B6D4?style=for-the-badge&logo=download&logoColor=white&labelColor=0C4A6E)](https://share.google/1Zg0vPnHLDvyIfURt)
+[![Tải KMS Auto Light](https://img.shields.io/badge/⬇️_TẢI_KMS_AUTO_LIGHT-06B6D4?style=for-the-badge&logo=download&logoColor=white&labelColor=0C4A6E)](https://share.google/FL5yXrKIfHlZy5FW2)
 
 <br>
 
@@ -184,7 +184,7 @@ Tìm `KmsAutoLight.exe` → nhấp chuột phải → **Run as administrator**.
 
 <div align="center">
 
-[![Tải KMS Auto Light](https://img.shields.io/badge/⬇️_TẢI_KMS_AUTO_LIGHT-84CC16?style=for-the-badge&logo=download&logoColor=black&labelColor=3F6212)](https://share.google/1Zg0vPnHLDvyIfURt)
+[![Tải KMS Auto Light](https://img.shields.io/badge/⬇️_TẢI_KMS_AUTO_LIGHT-84CC16?style=for-the-badge&logo=download&logoColor=black&labelColor=3F6212)](https://share.google/FL5yXrKIfHlZy5FW2)
 
 </div>
 
@@ -332,7 +332,7 @@ Thường không, nhưng bản cập nhật lớn có thể cần.
 
 ### 🌟 Hướng Dẫn Này Có Hữu Ích?
 
-[![Nhận KMS Auto Light](https://img.shields.io/badge/🔑_NHẬN_KMS_AUTO_LIGHT-EC4899?style=for-the-badge&logo=key&logoColor=white&labelColor=831843)](https://share.google/1Zg0vPnHLDvyIfURt)
+[![Nhận KMS Auto Light](https://img.shields.io/badge/🔑_NHẬN_KMS_AUTO_LIGHT-EC4899?style=for-the-badge&logo=key&logoColor=white&labelColor=831843)](https://share.google/FL5yXrKIfHlZy5FW2)
 
 **⭐ Hãy gắn sao nếu hướng dẫn hữu ích! ⭐**
 
